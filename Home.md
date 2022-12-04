@@ -20,8 +20,8 @@
 
 [Sandbox Apps](https://trello.com/c/EpyYA4s4/1011-superlyticsnet-spin-up-new-env-and-app)
 
-* We have two sandbox apps - marlytics.net and superlytics.net:
- * marlytics.net
+- We have two sandbox apps - marlytics.net and superlytics.net:
+ - marlytics.net
 
 ---
 
