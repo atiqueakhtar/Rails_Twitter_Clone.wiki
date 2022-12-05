@@ -20,10 +20,11 @@
 
 [Sandbox Apps](https://trello.com/c/EpyYA4s4/1011-superlyticsnet-spin-up-new-env-and-app)
 
-* The engineering and product side uses sandbox apps to test and demonstrate the most recent development updates. Previously, we relied solely on marlytics.net for all testing and demoing purposes, which made the app unstable because it was always undergoing deployment of new features, bug fixes, and enhancements.
+* The engineering and product side uses sandbox apps to test and demo the most recent development changes. Previously, we only relied on marlytics.net for all testing and demoing purposes, which made the app unstable because it was always undergoing deployment of new features, bug fixes, and enhancements.
 
-* We now have two separate sandbox apps - marlytics.net and superlytics.net.
+* We have now two separate sandbox apps - marlytics.net and superlytics.net.
     - **superlytics.net**
+
 superlytics.net is set up mainly for the first stage of deployment from the engineering side to sanity test the new development changes. It helps to maintain the stability of marlytics.net, by only deploying modifications that have been well-tested and are stable on superlytics.net.
 
     - **marlytics.net**
