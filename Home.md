@@ -23,13 +23,13 @@
 * The engineering and product side uses sandbox apps to test and demo the most recent development changes. Previously, we only relied on marlytics.net for all testing and demoing purposes, which made the app unstable because of the continuous deployment of new features, bug fixes, and enhancements.
 
 * We have now two separate sandbox apps - `marlytics.net` and `superlytics.net`.
-    - **[superlytics.net](superlytics.net)**
+    - [superlytics.net](superlytics.net)
 
         - superlytics.net is set up mainly for the first stage of deployment from the engineering side to sanity test the new development changes. It helps to maintain the stability of marlytics.net, by only deploying changes that have been well-tested and are stable on superlytics.net.
         - works on an anonymised production database dump.
         - Heroku app name - `marlytics`
 
-    - **[marlytics.net](marlytics.net)**
+    - [marlytics.net](marlytics.net)
 
         - marlytics.net is now stable and is mainly used by the product team to demo the app features and examine the latest stable changes that get deployed there.
         - works on an anonymised production database dump.
