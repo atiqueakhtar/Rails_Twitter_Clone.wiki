@@ -25,9 +25,11 @@
 * We have now two separate sandbox apps - marlytics.net and superlytics.net.
     - **superlytics.net**
 
-        - superlytics.net is set up mainly for the first stage of deployment from the engineering side to sanity test the new development changes. It helps to maintain the stability of marlytics.net, by only deploying modifications that have been well-tested and are stable on superlytics.net.
+        - superlytics.net is set up mainly for the first stage of deployment from the engineering side to sanity test the new development changes. It helps to maintain the stability of marlytics.net, by only deploying changes that have been well-tested and are stable on superlytics.net.
 
     - **marlytics.net**
+
+        - marlytics.net is now stable and is mainly used by the product team to demo the app features and examine the latest stable changes that get deployed there.
 
 ---
 
